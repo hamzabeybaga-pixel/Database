@@ -1,0 +1,6 @@
+{
+  "name": "Kasımoğlu",
+  "description": "Kasımoğlu Nakliyat - Akıllı Nakliyat Başvuru ve Operasyon Paneli",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
